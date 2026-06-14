@@ -1,0 +1,10 @@
+title       = "mathnet"
+baseURL     = "https://mathnet-cli.tamnd.com/"
+description = "Browse MathNet olympiad math problems"
+contentDir  = "content"
+outputDir   = "public"
+theme       = "tago-doks"
+syntaxHighlight = "true"
+
+[params]
+github = "https://github.com/tamnd/mathnet-cli"
